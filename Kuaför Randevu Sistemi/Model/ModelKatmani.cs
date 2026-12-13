@@ -7,10 +7,10 @@ namespace KuaforRandevu.Model
     {
         // Kendi MySQL sifreni Pwd= kismina yaz
         private static readonly string SunucuBaglanti =
-            "Server=localhost;Uid=root;Pwd=1234;Charset=utf8mb4;";
+            "Server=localhost;Uid=root;Pwd=;Charset=utf8mb4;";
 
         private static readonly string VeritabaniBaglanti =
-            "Server=localhost;Database=KuaforDB;Uid=root;Pwd=1234;Charset=utf8mb4;";
+            "Server=localhost;Database=KuaforDB;Uid=root;Pwd=;Charset=utf8mb4;";
 
         public static MySqlConnection BaglantiAl()
         {

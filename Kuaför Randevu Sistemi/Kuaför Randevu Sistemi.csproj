@@ -92,6 +92,7 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Service\Servicekatmani.cs" />
     <Compile Include="Validator.cs" />
     <Compile Include="Repository.cs" />
     <Compile Include="Form1.cs">
@@ -129,5 +130,6 @@
   <ItemGroup>
     <None Include="App.config" />
   </ItemGroup>
+  <ItemGroup />
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
